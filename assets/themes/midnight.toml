@@ -1,0 +1,25 @@
+schema = "lityogit/theme@1"
+id = "midnight"
+name = "Midnight"
+author = "LityoGit"
+mode = "dark"
+
+[colors]
+bg = "#0d1117"
+surface = "#161b22"
+text = "#e6edf3"
+muted = "#8b949e"
+accent = "#58a6ff"
+accent_text = "#0d1117"
+border = "#30363d"
+
+[typography]
+sans = "system-ui, -apple-system, Segoe UI, sans-serif"
+mono = "ui-monospace, SFMono-Regular, Menlo, monospace"
+
+[shape]
+radius = 10
+
+[layout]
+readme_width = 860
+portfolio = "cards"

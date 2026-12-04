@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180" role="img" aria-labelledby="title desc">
+  <title id="title">{{ title }}</title>
+  <desc id="desc">{{ desc }}</desc>
+  <rect width="480" height="180" rx="{{ radius }}" fill="{{ bg }}" stroke="{{ border }}"/>
+  <text x="24" y="34" font-family="{{ sans }}" font-size="14" font-weight="600" fill="{{ text }}">Top languages</text>
+{%- for row in rows %}
+  <text x="24" y="{{ row.label_y }}" font-family="{{ sans }}" font-size="13" fill="{{ text }}">{{ row.name }}</text>
+  <rect x="120" y="{{ row.y }}" width="300" height="10" rx="5" fill="{{ surface }}"/>
+  <rect x="120" y="{{ row.y }}" width="{{ row.width }}" height="10" rx="5" fill="{{ row.color }}"/>
+  <text x="432" y="{{ row.label_y }}" text-anchor="end" font-family="{{ sans }}" font-size="12" fill="{{ muted }}">{{ row.percent }}</text>
+{%- endfor %}
+</svg>

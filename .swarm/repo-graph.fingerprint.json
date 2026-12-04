@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "extractorStamp": "252ed1f5695e10f9a178bc7904dec6415592b0d3f46d981784681129df0057f1",
+  "exclusionStamp": "cceddb84f07166eb48fa3314cdb4ef68e65c367692eed22b40d7163525bc2198",
+  "files": {
+    "Cargo.toml": {
+      "size": 303,
+      "mtimeMs": 1796201599163.3147
+    },
+    "src/cli.rs": {
+      "size": 2093,
+      "mtimeMs": 1796202804687.5078
+    },
+    "src/error.rs": {
+      "size": 514,
+      "mtimeMs": 1796201831614.5862
+    },
+    "src/main.rs": {
+      "size": 103,
+      "mtimeMs": 1796200760468.9368
+    },
+    "src/model/bundle.rs": {
+      "size": 7759,
+      "mtimeMs": 1796267633229.443
+    },
+    "src/model/mod.rs": {
+      "size": 142,
+      "mtimeMs": 1796201831615.332
+    },
+    "src/model/overrides.rs": {
+      "size": 2354,
+      "mtimeMs": 1796267649300.965
+    },
+    "src/model/theme.rs": {
+      "size": 3787,
+      "mtimeMs": 1796201831617.5862
+    },
+    "src/themes.rs": {
+      "size": 2246,
+      "mtimeMs": 1796202849163.367
+    }
+  }
+}

@@ -1,0 +1,25 @@
+schema = "lityogit/theme@1"
+id = "paper"
+name = "Paper"
+author = "LityoGit"
+mode = "light"
+
+[colors]
+bg = "#faf8f3"
+surface = "#ffffff"
+text = "#2b2b2b"
+muted = "#6b6b6b"
+accent = "#b5651d"
+accent_text = "#ffffff"
+border = "#e0d8c8"
+
+[typography]
+sans = "ui-serif, Georgia, Times New Roman, serif"
+mono = "ui-monospace, SFMono-Regular, Menlo, monospace"
+
+[shape]
+radius = 4
+
+[layout]
+readme_width = 820
+portfolio = "terminal"

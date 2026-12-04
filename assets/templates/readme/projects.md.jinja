@@ -1,0 +1,4 @@
+## Featured projects
+
+{% for repo in repos %}- [{{ repo.name }}]({{ repo.url }}){% if repo.description %} — {{ repo.description }}{% endif %}{% if repo.language %} · {{ repo.language }}{% endif %}{% if repo.stars > 0 %} · ★ {{ repo.stars }}{% endif %}
+{% endfor %}

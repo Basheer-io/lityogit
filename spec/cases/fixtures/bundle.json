@@ -1,0 +1,81 @@
+{
+  "schema": "lityogit/bundle@1",
+  "source": {
+    "kind": "fixture",
+    "login": "mira",
+    "fetched_at": "2026-01-15T12:00:00Z"
+  },
+  "user": {
+    "login": "mira",
+    "name": "Mira Chen",
+    "bio": "Rust, tiny tools, and too much tea.",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1",
+    "company": "Independent",
+    "location": "Berlin",
+    "blog": "https://mira.example",
+    "twitter_username": "miracodes",
+    "followers": 128,
+    "following": 42,
+    "public_repos": 4,
+    "created_at": "2018-06-01T00:00:00Z"
+  },
+  "repos": [
+    {
+      "name": "tiny-forge",
+      "description": "A tiny static site generator",
+      "url": "https://github.com/mira/tiny-forge",
+      "homepage": "https://tiny-forge.example",
+      "language": "Rust",
+      "stars": 64,
+      "forks": 8,
+      "topics": ["rust", "static-site"],
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-01-10T00:00:00Z",
+      "pushed_at": "2026-01-12T00:00:00Z"
+    },
+    {
+      "name": "tea-cli",
+      "description": "Brew tracking from the terminal",
+      "url": "https://github.com/mira/tea-cli",
+      "homepage": "https://tea-cli.example",
+      "language": "Rust",
+      "stars": 23,
+      "forks": 3,
+      "topics": ["rust", "cli"],
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-01-05T00:00:00Z",
+      "pushed_at": "2026-01-09T00:00:00Z"
+    },
+    {
+      "name": "dotfiles",
+      "description": "My dotfiles",
+      "url": "https://github.com/mira/dotfiles",
+      "homepage": "https://dotfiles.example",
+      "language": "Shell",
+      "stars": 5,
+      "forks": 1,
+      "topics": ["config", "shell"],
+      "archived": false,
+      "fork": false,
+      "updated_at": "2026-01-01T00:00:00Z",
+      "pushed_at": "2026-01-02T00:00:00Z"
+    },
+    {
+      "name": "old-site",
+      "description": "A static site",
+      "url": "https://github.com/mira/old-site",
+      "homepage": "https://oldsite.example",
+      "language": "JavaScript",
+      "stars": 2,
+      "forks": 0,
+      "topics": ["site", "static"],
+      "archived": true,
+      "fork": false,
+      "updated_at": "2021-01-01T00:00:00Z",
+      "pushed_at": "2021-01-02T00:00:00Z"
+    }
+  ],
+  "contributions": null
+}

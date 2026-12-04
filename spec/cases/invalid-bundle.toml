@@ -1,0 +1,5 @@
+bin.name = "lityogit"
+args = ["analyze", "--input", "invalid-bundle.json", "--format", "json"]
+status.code = 2
+fs.base = "fixtures"
+fs.sandbox = true

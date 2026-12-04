@@ -1,0 +1,9 @@
+{
+  "schema": "lityogit/bundle@1",
+  "source": {
+    "kind": "fixture",
+    "login": "mira",
+    "fetched_at": "2026-01-15T12:00:00Z"
+  },
+  "repos": []
+}

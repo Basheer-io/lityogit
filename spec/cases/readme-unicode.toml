@@ -1,0 +1,5 @@
+bin.name = "lityogit"
+args = ["render", "readme", "--bundle", "unicode.json", "--theme", "minimal", "--base-url", "https://lityogit.example"]
+status.code = 0
+fs.base = "fixtures"
+fs.sandbox = true

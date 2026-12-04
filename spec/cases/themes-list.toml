@@ -1,0 +1,4 @@
+bin.name = "lityogit"
+args = ["themes", "list"]
+status.code = 0
+fs.sandbox = true

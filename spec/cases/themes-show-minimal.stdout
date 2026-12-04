@@ -1,0 +1,25 @@
+schema = "lityogit/theme@1"
+id = "minimal"
+name = "Minimal"
+author = "LityoGit"
+mode = "light"
+
+[colors]
+bg = "#ffffff"
+surface = "#f6f8fa"
+text = "#1f2328"
+muted = "#59636e"
+accent = "#0969da"
+accent_text = "#ffffff"
+border = "#d1d9e0"
+
+[typography]
+sans = "system-ui, -apple-system, Segoe UI, sans-serif"
+mono = "ui-monospace, SFMono-Regular, Menlo, monospace"
+
+[shape]
+radius = 10
+
+[layout]
+readme_width = 860
+portfolio = "cards"

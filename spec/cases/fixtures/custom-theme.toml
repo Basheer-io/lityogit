@@ -1,0 +1,25 @@
+schema = "lityogit/theme@1"
+id = "custom"
+name = "Custom"
+author = "Mira"
+mode = "dark"
+
+[colors]
+bg = "#0b1020"
+surface = "#131a2e"
+text = "#e6e9f2"
+muted = "#9aa4bf"
+accent = "#7c9cff"
+accent_text = "#0b1020"
+border = "#24304f"
+
+[typography]
+sans = "system-ui, sans-serif"
+mono = "ui-monospace, monospace"
+
+[shape]
+radius = 12
+
+[layout]
+readme_width = 900
+portfolio = "cards"

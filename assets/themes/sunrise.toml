@@ -1,0 +1,25 @@
+schema = "lityogit/theme@1"
+id = "sunrise"
+name = "Sunrise"
+author = "LityoGit"
+mode = "light"
+
+[colors]
+bg = "#fff7ed"
+surface = "#ffedd5"
+text = "#431407"
+muted = "#9a3412"
+accent = "#ea580c"
+accent_text = "#ffffff"
+border = "#fed7aa"
+
+[typography]
+sans = "system-ui, -apple-system, Segoe UI, sans-serif"
+mono = "ui-monospace, SFMono-Regular, Menlo, monospace"
+
+[shape]
+radius = 16
+
+[layout]
+readme_width = 880
+portfolio = "cards"

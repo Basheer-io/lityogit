@@ -1,0 +1,5 @@
+bin.name = "lityogit"
+args = ["themes", "validate", "bad-theme.toml"]
+status.code = 2
+fs.base = "fixtures"
+fs.sandbox = true

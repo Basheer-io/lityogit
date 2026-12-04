@@ -1,0 +1,6 @@
+{
+  "schema": "lityogit/overrides@1",
+  "tagline": "Systems, tea, and tiny tools",
+  "hidden_repos": ["dotfiles"],
+  "sections": ["header", "projects", "stack"]
+}

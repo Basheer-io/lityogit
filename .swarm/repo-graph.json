@@ -1,0 +1,721 @@
+{
+  "schema_version": "1.7.0",
+  "workspaceRoot": "/home/basheer.io/Documents/gitforge",
+  "nodes": {
+    "/home/basheer.io/Documents/gitforge/src/cli.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/cli.rs",
+      "moduleName": "src/cli.rs",
+      "exports": [
+        "Cli",
+        "Command",
+        "ThemesCommand",
+        "AnalyzeArgs",
+        "AnalyzeFormat",
+        "RenderCommand",
+        "ReadmeArgs"
+      ],
+      "exportLines": {
+        "Cli": 6,
+        "Command": 12,
+        "ThemesCommand": 28,
+        "AnalyzeArgs": 38,
+        "AnalyzeFormat": 53,
+        "RenderCommand": 59,
+        "ReadmeArgs": 65
+      },
+      "exportRanges": {
+        "Cli": {
+          "startLine": 6,
+          "endLine": 9
+        },
+        "Command": {
+          "startLine": 12,
+          "endLine": 25
+        },
+        "ThemesCommand": {
+          "startLine": 28,
+          "endLine": 35
+        },
+        "AnalyzeArgs": {
+          "startLine": 38,
+          "endLine": 50
+        },
+        "AnalyzeFormat": {
+          "startLine": 53,
+          "endLine": 56
+        },
+        "RenderCommand": {
+          "startLine": 59,
+          "endLine": 62
+        },
+        "ReadmeArgs": {
+          "startLine": 65,
+          "endLine": 84
+        }
+      },
+      "exportKinds": {
+        "Cli": "type",
+        "Command": "enum",
+        "ThemesCommand": "enum",
+        "AnalyzeArgs": "type",
+        "AnalyzeFormat": "enum",
+        "RenderCommand": "enum",
+        "ReadmeArgs": "type"
+      },
+      "imports": [
+        "clap",
+        "std::path"
+      ],
+      "language": "rust",
+      "mtime": "2026-12-02T09:13:24.687Z",
+      "sizeBytes": 2093,
+      "mtimeMs": 1796202804687.5078,
+      "ontology": {
+        "roles": [
+          "source_module"
+        ],
+        "packageBoundary": "src/cli.rs",
+        "routes": [],
+        "dataOperations": [],
+        "security": [
+          {
+            "kind": "input_validation",
+            "line": 34,
+            "evidence": "Validate { file: PathBuf },",
+            "confidence": "high"
+          }
+        ],
+        "conventions": [],
+        "findings": [],
+        "links": [
+          {
+            "kind": "VALIDATES",
+            "line": 34,
+            "evidence": "Validate { file: PathBuf },",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/error.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/error.rs",
+      "moduleName": "src/error.rs",
+      "exports": [
+        "AppError"
+      ],
+      "exportLines": {
+        "AppError": 2
+      },
+      "exportRanges": {
+        "AppError": {
+          "startLine": 2,
+          "endLine": 7
+        }
+      },
+      "exportKinds": {
+        "AppError": "enum"
+      },
+      "imports": [],
+      "language": "rust",
+      "mtime": "2026-12-02T08:57:11.614Z",
+      "sizeBytes": 514,
+      "mtimeMs": 1796201831614.5862,
+      "ontology": {
+        "roles": [
+          "source_module"
+        ],
+        "packageBoundary": "src/error.rs",
+        "routes": [],
+        "dataOperations": [],
+        "security": [],
+        "conventions": [],
+        "findings": [],
+        "links": []
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/main.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/main.rs",
+      "moduleName": "src/main.rs",
+      "exports": [],
+      "imports": [],
+      "language": "rust",
+      "mtime": "2026-12-02T08:39:20.468Z",
+      "sizeBytes": 103,
+      "mtimeMs": 1796200760468.9368,
+      "ontology": {
+        "roles": [
+          "source_module"
+        ],
+        "packageBoundary": "src/main.rs",
+        "routes": [],
+        "dataOperations": [],
+        "security": [],
+        "conventions": [],
+        "findings": [],
+        "links": []
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/model/bundle.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/model/bundle.rs",
+      "moduleName": "src/model/bundle.rs",
+      "exports": [
+        "NormalizedBundle",
+        "Source",
+        "User",
+        "Repo",
+        "LanguageShare",
+        "Stats",
+        "Contributions",
+        "ContributionWeek",
+        "Highlights",
+        "RawBundle"
+      ],
+      "exportLines": {
+        "NormalizedBundle": 12,
+        "Source": 24,
+        "User": 31,
+        "Repo": 47,
+        "LanguageShare": 63,
+        "Stats": 70,
+        "Contributions": 79,
+        "ContributionWeek": 85,
+        "Highlights": 90,
+        "RawBundle": 97
+      },
+      "exportRanges": {
+        "NormalizedBundle": {
+          "startLine": 12,
+          "endLine": 21
+        },
+        "Source": {
+          "startLine": 24,
+          "endLine": 28
+        },
+        "User": {
+          "startLine": 31,
+          "endLine": 44
+        },
+        "Repo": {
+          "startLine": 47,
+          "endLine": 60
+        },
+        "LanguageShare": {
+          "startLine": 63,
+          "endLine": 67
+        },
+        "Stats": {
+          "startLine": 70,
+          "endLine": 76
+        },
+        "Contributions": {
+          "startLine": 79,
+          "endLine": 82
+        },
+        "ContributionWeek": {
+          "startLine": 85,
+          "endLine": 87
+        },
+        "Highlights": {
+          "startLine": 90,
+          "endLine": 94
+        },
+        "RawBundle": {
+          "startLine": 97,
+          "endLine": 103
+        }
+      },
+      "exportKinds": {
+        "NormalizedBundle": "type",
+        "Source": "type",
+        "User": "type",
+        "Repo": "type",
+        "LanguageShare": "type",
+        "Stats": "type",
+        "Contributions": "type",
+        "ContributionWeek": "type",
+        "Highlights": "type",
+        "RawBundle": "type"
+      },
+      "imports": [
+        "std::collections",
+        "std",
+        "serde",
+        "super::bundle",
+        "super::overrides",
+        "super"
+      ],
+      "language": "rust",
+      "mtime": "2026-12-03T03:13:53.229Z",
+      "sizeBytes": 7759,
+      "mtimeMs": 1796267633229.443,
+      "ontology": {
+        "roles": [
+          "data_module"
+        ],
+        "packageBoundary": "src/model",
+        "routes": [],
+        "dataOperations": [],
+        "security": [],
+        "conventions": [],
+        "findings": [],
+        "links": []
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/model/mod.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/model/mod.rs",
+      "moduleName": "src/model/mod.rs",
+      "exports": [
+        "bundle",
+        "overrides",
+        "theme"
+      ],
+      "exportLines": {
+        "bundle": 1,
+        "overrides": 2,
+        "theme": 3
+      },
+      "exportRanges": {
+        "bundle": {
+          "startLine": 1,
+          "endLine": 1
+        },
+        "overrides": {
+          "startLine": 2,
+          "endLine": 2
+        },
+        "theme": {
+          "startLine": 3,
+          "endLine": 3
+        }
+      },
+      "exportKinds": {
+        "bundle": "type",
+        "overrides": "type",
+        "theme": "type"
+      },
+      "imports": [],
+      "language": "rust",
+      "mtime": "2026-12-02T08:57:11.615Z",
+      "sizeBytes": 142,
+      "mtimeMs": 1796201831615.332,
+      "ontology": {
+        "roles": [
+          "data_module"
+        ],
+        "packageBoundary": "src/model",
+        "routes": [],
+        "dataOperations": [],
+        "security": [],
+        "conventions": [],
+        "findings": [],
+        "links": []
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/model/overrides.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/model/overrides.rs",
+      "moduleName": "src/model/overrides.rs",
+      "exports": [
+        "Overrides"
+      ],
+      "exportLines": {
+        "Overrides": 8
+      },
+      "exportRanges": {
+        "Overrides": {
+          "startLine": 8,
+          "endLine": 13
+        }
+      },
+      "exportKinds": {
+        "Overrides": "type"
+      },
+      "imports": [
+        "std",
+        "serde",
+        "crate::error",
+        "super"
+      ],
+      "language": "rust",
+      "mtime": "2026-12-03T03:14:09.300Z",
+      "sizeBytes": 2354,
+      "mtimeMs": 1796267649300.965,
+      "ontology": {
+        "roles": [
+          "data_module"
+        ],
+        "packageBoundary": "src/model",
+        "routes": [],
+        "dataOperations": [],
+        "security": [],
+        "conventions": [],
+        "findings": [],
+        "links": []
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/model/theme.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/model/theme.rs",
+      "moduleName": "src/model/theme.rs",
+      "exports": [
+        "Theme",
+        "Colors",
+        "Typography",
+        "Shape",
+        "Layout"
+      ],
+      "exportLines": {
+        "Theme": 5,
+        "Colors": 19,
+        "Typography": 31,
+        "Shape": 38,
+        "Layout": 44
+      },
+      "exportRanges": {
+        "Theme": {
+          "startLine": 5,
+          "endLine": 15
+        },
+        "Colors": {
+          "startLine": 19,
+          "endLine": 27
+        },
+        "Typography": {
+          "startLine": 31,
+          "endLine": 34
+        },
+        "Shape": {
+          "startLine": 38,
+          "endLine": 40
+        },
+        "Layout": {
+          "startLine": 44,
+          "endLine": 47
+        }
+      },
+      "exportKinds": {
+        "Theme": "type",
+        "Colors": "type",
+        "Typography": "type",
+        "Shape": "type",
+        "Layout": "type"
+      },
+      "imports": [
+        "serde"
+      ],
+      "language": "rust",
+      "mtime": "2026-12-02T08:57:11.617Z",
+      "sizeBytes": 3787,
+      "mtimeMs": 1796201831617.5862,
+      "ontology": {
+        "roles": [
+          "data_module"
+        ],
+        "packageBoundary": "src/model",
+        "routes": [],
+        "dataOperations": [
+          {
+            "operation": "read",
+            "access": "unknown",
+            "line": 107,
+            "evidence": "let len = value.chars().count();"
+          }
+        ],
+        "security": [
+          {
+            "kind": "input_validation",
+            "line": 50,
+            "evidence": "pub fn validate(&self) -> Result<(), String> {",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 67,
+            "evidence": "validate_hex(\"colors.bg\", &self.colors.bg)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 68,
+            "evidence": "validate_hex(\"colors.surface\", &self.colors.surface)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 69,
+            "evidence": "validate_hex(\"colors.text\", &self.colors.text)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 70,
+            "evidence": "validate_hex(\"colors.muted\", &self.colors.muted)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 71,
+            "evidence": "validate_hex(\"colors.accent\", &self.colors.accent)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 72,
+            "evidence": "validate_hex(\"colors.accent_text\", &self.colors.accent_text)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 73,
+            "evidence": "validate_hex(\"colors.border\", &self.colors.border)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 111,
+            "evidence": "fn validate_hex(field: &str, value: &str) -> Result<(), String> {",
+            "confidence": "high"
+          }
+        ],
+        "conventions": [],
+        "findings": [],
+        "links": [
+          {
+            "kind": "VALIDATES",
+            "line": 50,
+            "evidence": "pub fn validate(&self) -> Result<(), String> {",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 67,
+            "evidence": "validate_hex(\"colors.bg\", &self.colors.bg)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 68,
+            "evidence": "validate_hex(\"colors.surface\", &self.colors.surface)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 69,
+            "evidence": "validate_hex(\"colors.text\", &self.colors.text)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 70,
+            "evidence": "validate_hex(\"colors.muted\", &self.colors.muted)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 71,
+            "evidence": "validate_hex(\"colors.accent\", &self.colors.accent)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 72,
+            "evidence": "validate_hex(\"colors.accent_text\", &self.colors.accent_text)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 73,
+            "evidence": "validate_hex(\"colors.border\", &self.colors.border)?;",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 111,
+            "evidence": "fn validate_hex(field: &str, value: &str) -> Result<(), String> {",
+            "confidence": "high"
+          }
+        ]
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/themes.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/themes.rs",
+      "moduleName": "src/themes.rs",
+      "exports": [
+        "list",
+        "raw",
+        "load",
+        "parse"
+      ],
+      "exportLines": {
+        "list": 15,
+        "raw": 21,
+        "load": 35,
+        "parse": 40
+      },
+      "exportRanges": {
+        "list": {
+          "startLine": 15,
+          "endLine": 19
+        },
+        "raw": {
+          "startLine": 21,
+          "endLine": 33
+        },
+        "load": {
+          "startLine": 35,
+          "endLine": 38
+        },
+        "parse": {
+          "startLine": 40,
+          "endLine": 47
+        }
+      },
+      "exportKinds": {
+        "list": "function",
+        "raw": "function",
+        "load": "function",
+        "parse": "function"
+      },
+      "imports": [
+        "crate::error",
+        "crate::model::theme",
+        "super"
+      ],
+      "language": "rust",
+      "mtime": "2026-12-02T09:14:09.163Z",
+      "sizeBytes": 2246,
+      "mtimeMs": 1796202849163.367,
+      "ontology": {
+        "roles": [
+          "source_module"
+        ],
+        "packageBoundary": "src/themes.rs",
+        "routes": [],
+        "dataOperations": [],
+        "security": [
+          {
+            "kind": "input_validation",
+            "line": 44,
+            "evidence": ".validate()",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 70,
+            "evidence": "let theme = load(id).expect(\"built-in theme must validate\");",
+            "confidence": "high"
+          }
+        ],
+        "conventions": [],
+        "findings": [],
+        "links": [
+          {
+            "kind": "VALIDATES",
+            "line": 44,
+            "evidence": ".validate()",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 70,
+            "evidence": "let theme = load(id).expect(\"built-in theme must validate\");",
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  },
+  "edges": [
+    {
+      "source": "/home/basheer.io/Documents/gitforge/src/themes.rs",
+      "target": "/home/basheer.io/Documents/gitforge/src/error.rs",
+      "importSpecifier": "crate::error",
+      "importType": "named",
+      "importedSymbols": [
+        "AppError"
+      ],
+      "usedSymbols": [
+        "AppError"
+      ],
+      "targetKind": "node"
+    },
+    {
+      "source": "/home/basheer.io/Documents/gitforge/src/themes.rs",
+      "target": "/home/basheer.io/Documents/gitforge/src/model/theme.rs",
+      "importSpecifier": "crate::model::theme",
+      "importType": "named",
+      "importedSymbols": [
+        "Theme"
+      ],
+      "usedSymbols": [],
+      "targetKind": "node"
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2026-12-04T08:39:32.028Z",
+    "generator": "repo-graph",
+    "nodeCount": 8,
+    "edgeCount": 2
+  },
+  "repoRootId": "gitforge",
+  "symbolEdges": [
+    {
+      "fromFile": "/home/basheer.io/Documents/gitforge/src/themes.rs",
+      "fromSymbol": "raw",
+      "toFile": "/home/basheer.io/Documents/gitforge/src/error.rs",
+      "toSymbol": "AppError",
+      "fromId": "1b3179fb3fe35c71a1b6bf7432e4e1dfb796639a957265c3c85478b07f06682b",
+      "toId": "3145c8041f0834397ba48cf4b94f1c47d4c0fa0e87d70cb2b32a8cfb50c18a18",
+      "id": "7c7a4aa52b1c10a6ecabf9990c606e83832d2fe45db9ea5838531c56a11b9d04",
+      "kind": "REFERENCES",
+      "confidence": 0.9,
+      "resolution": "import_binding",
+      "evidence": [
+        {
+          "file": "src/themes.rs",
+          "line": 27,
+          "snippetHash": "d50e792b94cce701f7fc7d7e608932ccbb06c52e5d1f307e5643d96bcc0d6b64",
+          "extractor": "tree-sitter/rust"
+        }
+      ]
+    },
+    {
+      "fromFile": "/home/basheer.io/Documents/gitforge/src/themes.rs",
+      "fromSymbol": "parse",
+      "toFile": "/home/basheer.io/Documents/gitforge/src/error.rs",
+      "toSymbol": "AppError",
+      "fromId": "0953512ed48714bcdb987669f8ad7dd6985d14e9355cafe5ca82e8adc79a3c04",
+      "toId": "3145c8041f0834397ba48cf4b94f1c47d4c0fa0e87d70cb2b32a8cfb50c18a18",
+      "id": "353833b321ac4bae9aeeb694505521ed9ac85f1ffc359dd78dd866dbdae33121",
+      "kind": "REFERENCES",
+      "confidence": 0.9,
+      "resolution": "import_binding",
+      "evidence": [
+        {
+          "file": "src/themes.rs",
+          "line": 42,
+          "snippetHash": "df73e1708504c34a28501a04da798b059a87aed4a1aa378cb1627760d37f6abe",
+          "extractor": "tree-sitter/rust"
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "extractionFailures": [],
+    "unresolvedImports": [],
+    "oversizedFiles": [],
+    "unsupportedFiles": [],
+    "binaryFiles": [],
+    "unreadableFiles": [],
+    "validationSkippedFiles": [],
+    "extractorInputWitnesses": [
+      {
+        "file": "Cargo.toml",
+        "kind": "manifest",
+        "sizeBytes": 303,
+        "mtimeMs": 1796201599163.3147
+      }
+    ],
+    "lowConfidenceEdgeCount": 0,
+    "walkTruncated": false,
+    "incrementalFallbacks": 0
+  }
+}

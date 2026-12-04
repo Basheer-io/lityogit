@@ -1,0 +1,4 @@
+bin.name = "lityogit"
+args = ["analyze", "--input", "missing.json"]
+status.code = 2
+fs.sandbox = true

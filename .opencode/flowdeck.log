@@ -1,0 +1,53 @@
+{"timestamp":"2026-12-02T09:09:16.290Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:09:16.370Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-02T09:13:07.590Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:07.601Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:07.603Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:20.393Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:27.403Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:30.739Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:33.250Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:37.448Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:37.982Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:40.771Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:13:47.885Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:10.698Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:14.109Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:21.520Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:22.008Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:25.154Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:32.412Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:33.064Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:33.823Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:33.852Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-02T09:14:35.955Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:44.656Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:45.256Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:48.409Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:14:55.516Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:15:17.182Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:15:17.290Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:15:17.302Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-02T09:15:20.531Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:15:27.720Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:15:28.249Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:15:31.222Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:15:39.015Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-02T09:56:45.115Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-03T03:10:31.464Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-03T03:16:04.824Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-03T03:18:15.054Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-03T03:20:20.629Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-03T03:21:39.448Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-03T03:22:25.945Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-04T08:40:31.857Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-04T08:40:33.361Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-04T08:40:33.802Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-04T08:40:34.250Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-04T09:16:39.891Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-04T09:28:04.866Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-04T09:29:12.677Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-04T09:29:48.173Z","event":"idle","phase":null,"detail":"Session is idle. State checkpointed — resume with /fd-resume."}
+{"timestamp":"2026-12-04T09:32:55.452Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-04T09:33:06.312Z","event":"error","phase":null,"detail":"Session encountered an error."}
+{"timestamp":"2026-12-04T09:42:27.089Z","event":"error","phase":null,"detail":"Session encountered an error."}
