@@ -132,8 +132,8 @@ fn run(cli: Cli) -> Result<(), AppError> {
                         io_message(&error)
                     ))
                 })?;
-                let raw = model::NormalizedBundle::from_json(&text).map_err(AppError::input)?;
-                raw
+                let raw = model::RawBundle::from_json(&text).map_err(AppError::input)?;
+                raw.normalize()
             } else if let Some(_login) = login {
                 return Err(AppError::input(
                     "network analysis is not available in M1; use --input <bundle.json>",
@@ -179,7 +179,9 @@ fn run(cli: Cli) -> Result<(), AppError> {
                         io_message(&error)
                     ))
                 })?;
-                let normalized = model::NormalizedBundle::from_json(&bundle_text).map_err(AppError::input)?;
+                let normalized = model::RawBundle::from_json(&bundle_text)
+                    .map_err(AppError::input)?
+                    .normalize();
                 let theme = model::raw_theme(&theme)
                     .and_then(model::parse_theme)
                     .map_err(AppError::input)?;

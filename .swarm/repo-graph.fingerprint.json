@@ -7,33 +7,41 @@
       "size": 303,
       "mtimeMs": 1796201599163.3147
     },
+    "src/analyze.rs": {
+      "size": 2403,
+      "mtimeMs": 1796376588582.0889
+    },
     "src/cli.rs": {
       "size": 2093,
       "mtimeMs": 1796202804687.5078
     },
     "src/error.rs": {
-      "size": 514,
-      "mtimeMs": 1796201831614.5862
+      "size": 1194,
+      "mtimeMs": 1796376430470.6357
     },
     "src/main.rs": {
-      "size": 103,
-      "mtimeMs": 1796200760468.9368
+      "size": 8933,
+      "mtimeMs": 1796376626986.956
     },
     "src/model/bundle.rs": {
-      "size": 7759,
-      "mtimeMs": 1796267633229.443
+      "size": 7722,
+      "mtimeMs": 1796376353314.9026
     },
     "src/model/mod.rs": {
-      "size": 142,
-      "mtimeMs": 1796201831615.332
+      "size": 1057,
+      "mtimeMs": 1796376674080.793
     },
     "src/model/overrides.rs": {
-      "size": 2354,
-      "mtimeMs": 1796267649300.965
+      "size": 2378,
+      "mtimeMs": 1796376411544.7012
     },
     "src/model/theme.rs": {
-      "size": 3787,
-      "mtimeMs": 1796201831617.5862
+      "size": 4856,
+      "mtimeMs": 1796376376120.8237
+    },
+    "src/render.rs": {
+      "size": 9296,
+      "mtimeMs": 1796376595252.0657
     },
     "src/themes.rs": {
       "size": 2246,

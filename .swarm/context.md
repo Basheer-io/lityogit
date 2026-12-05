@@ -4,12 +4,12 @@
 
 | Tool | Calls | Success | Failed | Avg Duration |
 |------|-------|---------|--------|--------------|
-| read | 33 | 33 | 0 | 101ms |
-| shell | 32 | 32 | 0 | 816ms |
-| write | 22 | 22 | 0 | 10ms |
-| edit | 6 | 6 | 0 | 9ms |
-| compress | 2 | 2 | 0 | 19ms |
-| glob | 2 | 2 | 0 | 34ms |
+| shell | 46 | 46 | 0 | 901ms |
+| edit | 21 | 21 | 0 | 44ms |
+| read | 7 | 7 | 0 | 44ms |
+| compress | 5 | 5 | 0 | 52ms |
+| write | 4 | 4 | 0 | 36ms |
+| glob | 3 | 3 | 0 | 34ms |
 | skill | 2 | 2 | 0 | 286ms |
 | memory_list | 1 | 1 | 0 | 5ms |
 | search_semantic | 1 | 1 | 0 | 6ms |

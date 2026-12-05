@@ -104,22 +104,24 @@
         "AppError"
       ],
       "exportLines": {
-        "AppError": 2
+        "AppError": 4
       },
       "exportRanges": {
         "AppError": {
-          "startLine": 2,
-          "endLine": 7
+          "startLine": 4,
+          "endLine": 8
         }
       },
       "exportKinds": {
         "AppError": "enum"
       },
-      "imports": [],
+      "imports": [
+        "std"
+      ],
       "language": "rust",
-      "mtime": "2026-12-02T08:57:11.614Z",
-      "sizeBytes": 514,
-      "mtimeMs": 1796201831614.5862,
+      "mtime": "2026-12-04T09:27:10.470Z",
+      "sizeBytes": 1194,
+      "mtimeMs": 1796376430470.6357,
       "ontology": {
         "roles": [
           "source_module"
@@ -137,22 +139,73 @@
       "filePath": "/home/basheer.io/Documents/gitforge/src/main.rs",
       "moduleName": "src/main.rs",
       "exports": [],
-      "imports": [],
+      "imports": [
+        "clap",
+        "std::path",
+        "std",
+        "error"
+      ],
       "language": "rust",
-      "mtime": "2026-12-02T08:39:20.468Z",
-      "sizeBytes": 103,
-      "mtimeMs": 1796200760468.9368,
+      "mtime": "2026-12-04T09:30:26.986Z",
+      "sizeBytes": 8933,
+      "mtimeMs": 1796376626986.956,
       "ontology": {
         "roles": [
           "source_module"
         ],
         "packageBoundary": "src/main.rs",
         "routes": [],
-        "dataOperations": [],
-        "security": [],
+        "dataOperations": [
+          {
+            "operation": "write",
+            "access": "unknown",
+            "line": 208,
+            "evidence": "\"cannot create '{}': {}\","
+          },
+          {
+            "operation": "write",
+            "access": "unknown",
+            "line": 216,
+            "evidence": "\"cannot create '{}': {}\","
+          }
+        ],
+        "security": [
+          {
+            "kind": "input_validation",
+            "line": 56,
+            "evidence": "Validate { file: PathBuf },",
+            "confidence": "high"
+          },
+          {
+            "kind": "input_validation",
+            "line": 108,
+            "evidence": "ThemeAction::Validate { file } => {",
+            "confidence": "high"
+          }
+        ],
         "conventions": [],
-        "findings": [],
-        "links": []
+        "findings": [
+          {
+            "code": "multiple_writes_without_detected_transaction",
+            "severity": "low",
+            "message": "Multiple write/delete operations were detected without a transaction fact.",
+            "line": 208
+          }
+        ],
+        "links": [
+          {
+            "kind": "VALIDATES",
+            "line": 56,
+            "evidence": "Validate { file: PathBuf },",
+            "confidence": "high"
+          },
+          {
+            "kind": "VALIDATES",
+            "line": 108,
+            "evidence": "ThemeAction::Validate { file } => {",
+            "confidence": "high"
+          }
+        ]
       }
     },
     "/home/basheer.io/Documents/gitforge/src/model/bundle.rs": {
@@ -171,57 +224,57 @@
         "RawBundle"
       ],
       "exportLines": {
-        "NormalizedBundle": 12,
-        "Source": 24,
-        "User": 31,
-        "Repo": 47,
-        "LanguageShare": 63,
-        "Stats": 70,
-        "Contributions": 79,
-        "ContributionWeek": 85,
-        "Highlights": 90,
-        "RawBundle": 97
+        "NormalizedBundle": 11,
+        "Source": 23,
+        "User": 30,
+        "Repo": 46,
+        "LanguageShare": 62,
+        "Stats": 69,
+        "Contributions": 78,
+        "ContributionWeek": 84,
+        "Highlights": 89,
+        "RawBundle": 96
       },
       "exportRanges": {
         "NormalizedBundle": {
-          "startLine": 12,
-          "endLine": 21
+          "startLine": 11,
+          "endLine": 20
         },
         "Source": {
-          "startLine": 24,
-          "endLine": 28
+          "startLine": 23,
+          "endLine": 27
         },
         "User": {
-          "startLine": 31,
-          "endLine": 44
+          "startLine": 30,
+          "endLine": 43
         },
         "Repo": {
-          "startLine": 47,
-          "endLine": 60
+          "startLine": 46,
+          "endLine": 59
         },
         "LanguageShare": {
-          "startLine": 63,
-          "endLine": 67
+          "startLine": 62,
+          "endLine": 66
         },
         "Stats": {
-          "startLine": 70,
-          "endLine": 76
+          "startLine": 69,
+          "endLine": 75
         },
         "Contributions": {
-          "startLine": 79,
-          "endLine": 82
+          "startLine": 78,
+          "endLine": 81
         },
         "ContributionWeek": {
-          "startLine": 85,
-          "endLine": 87
+          "startLine": 84,
+          "endLine": 86
         },
         "Highlights": {
-          "startLine": 90,
-          "endLine": 94
+          "startLine": 89,
+          "endLine": 93
         },
         "RawBundle": {
-          "startLine": 97,
-          "endLine": 103
+          "startLine": 96,
+          "endLine": 102
         }
       },
       "exportKinds": {
@@ -240,14 +293,13 @@
         "std::collections",
         "std",
         "serde",
-        "super::bundle",
         "super::overrides",
         "super"
       ],
       "language": "rust",
-      "mtime": "2026-12-03T03:13:53.229Z",
-      "sizeBytes": 7759,
-      "mtimeMs": 1796267633229.443,
+      "mtime": "2026-12-04T09:25:53.314Z",
+      "sizeBytes": 7722,
+      "mtimeMs": 1796376353314.9026,
       "ontology": {
         "roles": [
           "data_module"
@@ -265,39 +317,39 @@
       "filePath": "/home/basheer.io/Documents/gitforge/src/model/mod.rs",
       "moduleName": "src/model/mod.rs",
       "exports": [
-        "bundle",
-        "overrides",
-        "theme"
+        "theme_ids",
+        "raw_theme",
+        "parse_theme"
       ],
       "exportLines": {
-        "bundle": 1,
-        "overrides": 2,
-        "theme": 3
+        "theme_ids": 10,
+        "raw_theme": 14,
+        "parse_theme": 27
       },
       "exportRanges": {
-        "bundle": {
-          "startLine": 1,
-          "endLine": 1
+        "theme_ids": {
+          "startLine": 10,
+          "endLine": 12
         },
-        "overrides": {
-          "startLine": 2,
-          "endLine": 2
+        "raw_theme": {
+          "startLine": 14,
+          "endLine": 25
         },
-        "theme": {
-          "startLine": 3,
-          "endLine": 3
+        "parse_theme": {
+          "startLine": 27,
+          "endLine": 31
         }
       },
       "exportKinds": {
-        "bundle": "type",
-        "overrides": "type",
-        "theme": "type"
+        "theme_ids": "function",
+        "raw_theme": "function",
+        "parse_theme": "function"
       },
       "imports": [],
       "language": "rust",
-      "mtime": "2026-12-02T08:57:11.615Z",
-      "sizeBytes": 142,
-      "mtimeMs": 1796201831615.332,
+      "mtime": "2026-12-04T09:31:14.080Z",
+      "sizeBytes": 1057,
+      "mtimeMs": 1796376674080.793,
       "ontology": {
         "roles": [
           "data_module"
@@ -305,10 +357,24 @@
         "packageBoundary": "src/model",
         "routes": [],
         "dataOperations": [],
-        "security": [],
+        "security": [
+          {
+            "kind": "input_validation",
+            "line": 29,
+            "evidence": "theme.validate()?;",
+            "confidence": "high"
+          }
+        ],
         "conventions": [],
         "findings": [],
-        "links": []
+        "links": [
+          {
+            "kind": "VALIDATES",
+            "line": 29,
+            "evidence": "theme.validate()?;",
+            "confidence": "high"
+          }
+        ]
       }
     },
     "/home/basheer.io/Documents/gitforge/src/model/overrides.rs": {
@@ -336,9 +402,9 @@
         "super"
       ],
       "language": "rust",
-      "mtime": "2026-12-03T03:14:09.300Z",
-      "sizeBytes": 2354,
-      "mtimeMs": 1796267649300.965,
+      "mtime": "2026-12-04T09:26:51.544Z",
+      "sizeBytes": 2378,
+      "mtimeMs": 1796376411544.7012,
       "ontology": {
         "roles": [
           "data_module"
@@ -357,121 +423,117 @@
       "moduleName": "src/model/theme.rs",
       "exports": [
         "Theme",
+        "Mode",
         "Colors",
         "Typography",
         "Shape",
-        "Layout"
+        "Layout",
+        "PortfolioLayout"
       ],
       "exportLines": {
-        "Theme": 5,
-        "Colors": 19,
-        "Typography": 31,
-        "Shape": 38,
-        "Layout": 44
+        "Theme": 6,
+        "Mode": 20,
+        "Colors": 26,
+        "Typography": 37,
+        "Shape": 43,
+        "Layout": 48,
+        "PortfolioLayout": 55
       },
       "exportRanges": {
         "Theme": {
-          "startLine": 5,
-          "endLine": 15
+          "startLine": 6,
+          "endLine": 16
+        },
+        "Mode": {
+          "startLine": 20,
+          "endLine": 23
         },
         "Colors": {
-          "startLine": 19,
-          "endLine": 27
-        },
-        "Typography": {
-          "startLine": 31,
+          "startLine": 26,
           "endLine": 34
         },
-        "Shape": {
-          "startLine": 38,
+        "Typography": {
+          "startLine": 37,
           "endLine": 40
         },
+        "Shape": {
+          "startLine": 43,
+          "endLine": 45
+        },
         "Layout": {
-          "startLine": 44,
-          "endLine": 47
+          "startLine": 48,
+          "endLine": 51
+        },
+        "PortfolioLayout": {
+          "startLine": 55,
+          "endLine": 59
         }
       },
       "exportKinds": {
         "Theme": "type",
+        "Mode": "enum",
         "Colors": "type",
         "Typography": "type",
         "Shape": "type",
-        "Layout": "type"
+        "Layout": "type",
+        "PortfolioLayout": "enum"
       },
       "imports": [
-        "serde"
+        "serde",
+        "super"
       ],
       "language": "rust",
-      "mtime": "2026-12-02T08:57:11.617Z",
-      "sizeBytes": 3787,
-      "mtimeMs": 1796201831617.5862,
+      "mtime": "2026-12-04T09:26:16.120Z",
+      "sizeBytes": 4856,
+      "mtimeMs": 1796376376120.8237,
       "ontology": {
         "roles": [
           "data_module"
         ],
         "packageBoundary": "src/model",
         "routes": [],
-        "dataOperations": [
-          {
-            "operation": "read",
-            "access": "unknown",
-            "line": 107,
-            "evidence": "let len = value.chars().count();"
-          }
-        ],
+        "dataOperations": [],
         "security": [
           {
             "kind": "input_validation",
-            "line": 50,
+            "line": 62,
             "evidence": "pub fn validate(&self) -> Result<(), String> {",
             "confidence": "high"
           },
           {
             "kind": "input_validation",
-            "line": 67,
-            "evidence": "validate_hex(\"colors.bg\", &self.colors.bg)?;",
+            "line": 75,
+            "evidence": "self.validate_colors()?;",
             "confidence": "high"
           },
           {
             "kind": "input_validation",
-            "line": 68,
-            "evidence": "validate_hex(\"colors.surface\", &self.colors.surface)?;",
+            "line": 76,
+            "evidence": "self.validate_typography()?;",
             "confidence": "high"
           },
           {
             "kind": "input_validation",
-            "line": 69,
-            "evidence": "validate_hex(\"colors.text\", &self.colors.text)?;",
+            "line": 86,
+            "evidence": "fn validate_colors(&self) -> Result<(), String> {",
             "confidence": "high"
           },
           {
             "kind": "input_validation",
-            "line": 70,
-            "evidence": "validate_hex(\"colors.muted\", &self.colors.muted)?;",
+            "line": 103,
+            "evidence": "fn validate_typography(&self) -> Result<(), String> {",
             "confidence": "high"
           },
           {
             "kind": "input_validation",
-            "line": 71,
-            "evidence": "validate_hex(\"colors.accent\", &self.colors.accent)?;",
+            "line": 152,
+            "evidence": "theme.validate().expect(\"minimal theme must validate\");",
             "confidence": "high"
           },
           {
             "kind": "input_validation",
-            "line": 72,
-            "evidence": "validate_hex(\"colors.accent_text\", &self.colors.accent_text)?;",
-            "confidence": "high"
-          },
-          {
-            "kind": "input_validation",
-            "line": 73,
-            "evidence": "validate_hex(\"colors.border\", &self.colors.border)?;",
-            "confidence": "high"
-          },
-          {
-            "kind": "input_validation",
-            "line": 111,
-            "evidence": "fn validate_hex(field: &str, value: &str) -> Result<(), String> {",
+            "line": 159,
+            "evidence": "let error = theme.validate().expect_err(\"bad color must fail\");",
             "confidence": "high"
           }
         ],
@@ -480,56 +542,44 @@
         "links": [
           {
             "kind": "VALIDATES",
-            "line": 50,
+            "line": 62,
             "evidence": "pub fn validate(&self) -> Result<(), String> {",
             "confidence": "high"
           },
           {
             "kind": "VALIDATES",
-            "line": 67,
-            "evidence": "validate_hex(\"colors.bg\", &self.colors.bg)?;",
+            "line": 75,
+            "evidence": "self.validate_colors()?;",
             "confidence": "high"
           },
           {
             "kind": "VALIDATES",
-            "line": 68,
-            "evidence": "validate_hex(\"colors.surface\", &self.colors.surface)?;",
+            "line": 76,
+            "evidence": "self.validate_typography()?;",
             "confidence": "high"
           },
           {
             "kind": "VALIDATES",
-            "line": 69,
-            "evidence": "validate_hex(\"colors.text\", &self.colors.text)?;",
+            "line": 86,
+            "evidence": "fn validate_colors(&self) -> Result<(), String> {",
             "confidence": "high"
           },
           {
             "kind": "VALIDATES",
-            "line": 70,
-            "evidence": "validate_hex(\"colors.muted\", &self.colors.muted)?;",
+            "line": 103,
+            "evidence": "fn validate_typography(&self) -> Result<(), String> {",
             "confidence": "high"
           },
           {
             "kind": "VALIDATES",
-            "line": 71,
-            "evidence": "validate_hex(\"colors.accent\", &self.colors.accent)?;",
+            "line": 152,
+            "evidence": "theme.validate().expect(\"minimal theme must validate\");",
             "confidence": "high"
           },
           {
             "kind": "VALIDATES",
-            "line": 72,
-            "evidence": "validate_hex(\"colors.accent_text\", &self.colors.accent_text)?;",
-            "confidence": "high"
-          },
-          {
-            "kind": "VALIDATES",
-            "line": 73,
-            "evidence": "validate_hex(\"colors.border\", &self.colors.border)?;",
-            "confidence": "high"
-          },
-          {
-            "kind": "VALIDATES",
-            "line": 111,
-            "evidence": "fn validate_hex(field: &str, value: &str) -> Result<(), String> {",
+            "line": 159,
+            "evidence": "let error = theme.validate().expect_err(\"bad color must fail\");",
             "confidence": "high"
           }
         ]
@@ -621,6 +671,105 @@
           }
         ]
       }
+    },
+    "/home/basheer.io/Documents/gitforge/src/analyze.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/analyze.rs",
+      "moduleName": "src/analyze.rs",
+      "exports": [
+        "summary"
+      ],
+      "exportLines": {
+        "summary": 3
+      },
+      "exportRanges": {
+        "summary": {
+          "startLine": 3,
+          "endLine": 79
+        }
+      },
+      "exportKinds": {
+        "summary": "function"
+      },
+      "imports": [
+        "crate::model"
+      ],
+      "language": "rust",
+      "mtime": "2026-12-04T09:29:48.582Z",
+      "sizeBytes": 2403,
+      "mtimeMs": 1796376588582.0889,
+      "ontology": {
+        "roles": [
+          "source_module"
+        ],
+        "packageBoundary": "src/analyze.rs",
+        "routes": [],
+        "dataOperations": [],
+        "security": [],
+        "conventions": [],
+        "findings": [],
+        "links": []
+      }
+    },
+    "/home/basheer.io/Documents/gitforge/src/render.rs": {
+      "filePath": "/home/basheer.io/Documents/gitforge/src/render.rs",
+      "moduleName": "src/render.rs",
+      "exports": [
+        "RenderPlan",
+        "plan",
+        "markdown",
+        "svg"
+      ],
+      "exportLines": {
+        "RenderPlan": 4,
+        "plan": 12,
+        "markdown": 28,
+        "svg": 157
+      },
+      "exportRanges": {
+        "RenderPlan": {
+          "startLine": 4,
+          "endLine": 10
+        },
+        "plan": {
+          "startLine": 12,
+          "endLine": 26
+        },
+        "markdown": {
+          "startLine": 28,
+          "endLine": 155
+        },
+        "svg": {
+          "startLine": 157,
+          "endLine": 225
+        }
+      },
+      "exportKinds": {
+        "RenderPlan": "type",
+        "plan": "function",
+        "markdown": "type",
+        "svg": "type"
+      },
+      "imports": [
+        "crate::model",
+        "super",
+        "crate::render::escape"
+      ],
+      "language": "rust",
+      "mtime": "2026-12-04T09:29:55.252Z",
+      "sizeBytes": 9296,
+      "mtimeMs": 1796376595252.0657,
+      "ontology": {
+        "roles": [
+          "source_module"
+        ],
+        "packageBoundary": "src/render.rs",
+        "routes": [],
+        "dataOperations": [],
+        "security": [],
+        "conventions": [],
+        "findings": [],
+        "links": []
+      }
     }
   },
   "edges": [
@@ -647,13 +796,37 @@
       ],
       "usedSymbols": [],
       "targetKind": "node"
+    },
+    {
+      "source": "/home/basheer.io/Documents/gitforge/src/analyze.rs",
+      "target": "/home/basheer.io/Documents/gitforge/src/model/mod.rs",
+      "importSpecifier": "crate::model",
+      "importType": "named",
+      "importedSymbols": [
+        "NormalizedBundle"
+      ],
+      "usedSymbols": [],
+      "targetKind": "node"
+    },
+    {
+      "source": "/home/basheer.io/Documents/gitforge/src/render.rs",
+      "target": "/home/basheer.io/Documents/gitforge/src/model/mod.rs",
+      "importSpecifier": "crate::model",
+      "importType": "named",
+      "importedSymbols": [
+        "NormalizedBundle",
+        "Overrides",
+        "Theme"
+      ],
+      "usedSymbols": [],
+      "targetKind": "node"
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-04T08:39:32.028Z",
+    "generatedAt": "2026-12-04T10:34:13.100Z",
     "generator": "repo-graph",
-    "nodeCount": 8,
-    "edgeCount": 2
+    "nodeCount": 10,
+    "edgeCount": 4
   },
   "repoRootId": "gitforge",
   "symbolEdges": [

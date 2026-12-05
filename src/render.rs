@@ -42,9 +42,13 @@ pub mod markdown {
 
         // Header
         out.push_str(&format!("# {name}\n\n"));
-        if !plan.overrides.tagline.is_empty() {
-            out.push_str(&format!("{tagline}\n\n"));
-        }
+        // Always print bio as tagline paragraph (unless overridden)
+        let tagline = if !plan.overrides.tagline.is_empty() {
+            markdown_escape(&plan.overrides.tagline)
+        } else {
+            bio
+        };
+        out.push_str(&format!("{tagline}\n\n"));
 
         // Meta line
         let mut meta = Vec::new();
@@ -64,12 +68,13 @@ pub mod markdown {
         }
         if !plan.bundle.user.twitter_username.is_empty() {
             meta.push(format!(
-                "[@{twitter}](https://twitter.com/{twitter})",
-                twitter = plan.bundle.user.twitter_username
+                "[@{}](https://github.com/{})",
+                plan.bundle.user.login,
+                plan.bundle.user.login
             ));
         }
         if !meta.is_empty() {
-            out.push_str(&format!("{}  \n\n", meta.join(" · ")));
+            out.push_str(&format!("{}\n\n", meta.join(" · ")));
         }
 
         // Sections order from overrides

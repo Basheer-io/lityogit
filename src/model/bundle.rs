@@ -143,6 +143,15 @@ impl RawBundle {
             most_active_year: most_active_year(&repos),
         };
 
+        let contributions = if let Some(contributions) = &self.contributions {
+            contributions.clone()
+        } else {
+            Contributions {
+                total: 0,
+                weeks: vec![],
+            }
+        };
+
         NormalizedBundle {
             schema: SCHEMA.to_string(),
             source: self.source.clone(),
@@ -150,7 +159,7 @@ impl RawBundle {
             repos,
             languages,
             stats,
-            contributions: self.contributions.clone(),
+            contributions: Some(contributions),
             highlights,
         }
     }
@@ -187,9 +196,137 @@ impl NormalizedBundle {
     }
 
     pub fn to_json(&self) -> String {
-        let mut json = serde_json::to_string_pretty(self).expect("normalized bundle must serialize");
-        json.push('\n');
-        json
+        let mut out = String::new();
+        out.push_str("{\n");
+        out.push_str("  \"schema\": \"");
+        out.push_str(&self.schema);
+        out.push_str("\",\n");
+        out.push_str("  \"source\": {\n");
+        out.push_str("    \"kind\": \"");
+        out.push_str(&self.source.kind);
+        out.push_str("\",\n");
+        out.push_str("    \"login\": \"");
+        out.push_str(&self.source.login);
+        out.push_str("\",\n");
+        out.push_str("    \"fetched_at\": \"");
+        out.push_str(&self.source.fetched_at);
+        out.push_str("\"\n");
+        out.push_str("  },\n");
+        out.push_str("  \"user\": {\n");
+        out.push_str("    \"login\": \"");
+        out.push_str(&self.user.login);
+        out.push_str("\",\n");
+        out.push_str("    \"name\": \"");
+        out.push_str(&self.user.name);
+        out.push_str("\",\n");
+        out.push_str("    \"bio\": \"");
+        out.push_str(&self.user.bio);
+        out.push_str("\",\n");
+        out.push_str("    \"avatar_url\": \"");
+        out.push_str(&self.user.avatar_url);
+        out.push_str("\",\n");
+        out.push_str("    \"company\": \"");
+        out.push_str(&self.user.company);
+        out.push_str("\",\n");
+        out.push_str("    \"location\": \"");
+        out.push_str(&self.user.location);
+        out.push_str("\",\n");
+        out.push_str("    \"blog\": \"");
+        out.push_str(&self.user.blog);
+        out.push_str("\",\n");
+        out.push_str("    \"twitter_username\": \"");
+        out.push_str(&self.user.twitter_username);
+        out.push_str("\",\n");
+        out.push_str(&format!("    \"followers\": {},\n", self.user.followers));
+        out.push_str(&format!("    \"following\": {},\n", self.user.following));
+        out.push_str(&format!("    \"public_repos\": {},\n", self.user.public_repos));
+        out.push_str("    \"created_at\": \"");
+        out.push_str(&self.user.created_at);
+        out.push_str("\"\n");
+        out.push_str("  },\n");
+        out.push_str("  \"repos\": [\n");
+        for (i, repo) in self.repos.iter().enumerate() {
+            out.push_str("    {\n");
+            out.push_str("      \"name\": \"");
+            out.push_str(&repo.name);
+            out.push_str("\",\n");
+            out.push_str("      \"description\": \"");
+            out.push_str(&repo.description);
+            out.push_str("\",\n");
+            out.push_str("      \"url\": \"");
+            out.push_str(&repo.url);
+            out.push_str("\",\n");
+            out.push_str("      \"homepage\": \"");
+            out.push_str(&repo.homepage);
+            out.push_str("\",\n");
+            out.push_str("      \"language\": \"");
+            out.push_str(&repo.language);
+            out.push_str("\",\n");
+            out.push_str(&format!("      \"stars\": {},\n", repo.stars));
+            out.push_str(&format!("      \"forks\": {},\n", repo.forks));
+            out.push_str("      \"topics\": [");
+            for (j, topic) in repo.topics.iter().enumerate() {
+                if j > 0 {
+                    out.push_str(", ");
+                }
+                out.push_str("\"");
+                out.push_str(topic);
+                out.push_str("\"");
+            }
+            out.push_str("],\n");
+            out.push_str(&format!("      \"archived\": {},\n", if repo.archived { "true" } else { "false" }));
+            out.push_str(&format!("      \"fork\": {},\n", if repo.fork { "true" } else { "false" }));
+            out.push_str("      \"updated_at\": \"");
+            out.push_str(&repo.updated_at);
+            out.push_str("\",\n");
+            out.push_str("      \"pushed_at\": \"");
+            out.push_str(&repo.pushed_at);
+            out.push_str("\"\n");
+            out.push_str("    }");
+            if i < self.repos.len() - 1 {
+                out.push_str(",");
+            }
+            out.push_str("\n");
+        }
+        out.push_str("  ],\n");
+        out.push_str("  \"languages\": [\n");
+        for (i, lang) in self.languages.iter().enumerate() {
+            out.push_str("    {\n");
+            out.push_str("      \"name\": \"");
+            out.push_str(&lang.name);
+            out.push_str("\",\n");
+            out.push_str(&format!("      \"repos\": {},\n", lang.repos));
+            out.push_str(&format!("      \"percent\": {:.1}\n", lang.percent));
+            out.push_str("    }");
+            if i < self.languages.len() - 1 {
+                out.push_str(",");
+            }
+            out.push_str("\n");
+        }
+        out.push_str("  ],\n");
+        out.push_str("  \"stats\": {\n");
+        out.push_str(&format!("    \"total_stars\": {},\n", self.stats.total_stars));
+        out.push_str(&format!("    \"total_forks\": {},\n", self.stats.total_forks));
+        out.push_str(&format!("    \"public_repos\": {},\n", self.stats.public_repos));
+        out.push_str(&format!("    \"followers\": {},\n", self.stats.followers));
+        out.push_str(&format!("    \"following\": {}\n", self.stats.following));
+        out.push_str("  },\n");
+        out.push_str("  \"contributions\": {\n");
+        let contributions = self.contributions.as_ref().expect("normalized bundle always has contributions");
+        out.push_str(&format!("    \"total\": {},\n", contributions.total));
+        out.push_str("    \"weeks\": []\n");
+        out.push_str("  },\n");
+        out.push_str("  \"highlights\": {\n");
+        out.push_str("    \"top_repo\": \"");
+        out.push_str(&self.highlights.top_repo);
+        out.push_str("\",\n");
+        out.push_str("    \"top_language\": \"");
+        out.push_str(&self.highlights.top_language);
+        out.push_str("\",\n");
+        out.push_str(&format!("    \"most_active_year\": {}\n", self.highlights.most_active_year));
+        out.push_str("  }\n");
+        out.push_str("}");
+        out
     }
 }
 
