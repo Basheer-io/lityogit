@@ -26,12 +26,46 @@ Independent · Berlin · [mira.example](https://mira.example) · [@mira](https:/
 
 ## Install
 
+### Quick (cargo)
+
 ```bash
-# Install both `lityogit` and `lyg` binaries
+# Installs both `lityogit` and `lyg` binaries
 cargo install --git https://github.com/Basheer-io/lityogit
 ```
 
-Or with a prebuilt binary from [releases](https://github.com/Basheer-io/lityogit/releases).
+Requires Rust 1.78+ (`rustup update stable`).
+
+### Prebuilt binaries
+
+Download from [releases](https://github.com/Basheer-io/lityogit/releases) — pick your platform:
+
+| Platform | File |
+|----------|------|
+| Linux x86_64 (musl) | `lityogit-x86_64-unknown-linux-musl.tar.gz` |
+| Linux x86_64 (glibc) | `lityogit-x86_64-unknown-linux-gnu.tar.gz` |
+| macOS Apple Silicon | `lityogit-aarch64-apple-darwin.tar.gz` |
+| macOS Intel | `lityogit-x86_64-apple-darwin.tar.gz` |
+| Windows x86_64 | `lityogit-x86_64-pc-windows-msvc.zip` |
+
+Extract and put `lityogit` / `lyg` in your `$PATH`.
+
+### Build from source
+
+```bash
+git clone https://github.com/Basheer-io/lityogit
+cd lityogit
+cargo build --release
+# Binaries at ./target/release/lityogit and ./target/release/lyg
+```
+
+### Verify
+
+```bash
+lityogit --help
+lyg --help
+```
+
+Both should show identical commands.
 
 ---
 
