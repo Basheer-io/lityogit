@@ -1,0 +1,25 @@
+schema = "lityogit/theme@1"
+id = "dracula"
+name = "Dracula"
+author = "LityoGit"
+mode = "dark"
+
+[colors]
+bg = "#282a36"
+surface = "#44475a"
+text = "#f8f8f2"
+muted = "#6272a4"
+accent = "#bd93f9"
+accent_text = "#282a36"
+border = "#6272a4"
+
+[typography]
+sans = "system-ui, -apple-system, Segoe UI, sans-serif"
+mono = "ui-monospace, SFMono-Regular, Menlo, monospace"
+
+[shape]
+radius = 10
+
+[layout]
+readme_width = 860
+portfolio = "cards"

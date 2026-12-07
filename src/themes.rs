@@ -6,6 +6,10 @@ const BUILTINS: &[(&str, &str)] = &[
         "midnight",
         include_str!("../assets/themes/midnight.toml"),
     ),
+    (
+        "dracula",
+        include_str!("../assets/themes/dracula.toml"),
+    ),
     ("minimal", include_str!("../assets/themes/minimal.toml")),
     ("paper", include_str!("../assets/themes/paper.toml")),
     ("sunrise", include_str!("../assets/themes/sunrise.toml")),
@@ -61,7 +65,7 @@ mod tests {
         sorted.sort_unstable();
         sorted.dedup();
         assert_eq!(ids, sorted);
-        assert_eq!(ids.len(), 5);
+        assert_eq!(ids.len(), 6);
     }
 
     #[test]
@@ -77,7 +81,7 @@ mod tests {
         let error = raw("nope").expect_err("must reject unknown theme");
         assert_eq!(
             error.to_string(),
-            "unknown theme 'nope' (available: midnight, minimal, paper, sunrise, terminal)"
+            "unknown theme 'nope' (available: dracula, midnight, minimal, paper, sunrise, terminal)"
         );
     }
 }
