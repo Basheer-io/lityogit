@@ -2,7 +2,7 @@ use clap::{Args, Parser, Subcommand, ValueEnum};
 use std::path::PathBuf;
 
 #[derive(Debug, Parser)]
-#[command(name = "lityogit", version, about = "Customize your git")]
+#[command(name = "lityogit", alias = "lyg", version, about = "Customize your git")]
 pub struct Cli {
     #[command(subcommand)]
     pub command: Command,
