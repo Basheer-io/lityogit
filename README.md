@@ -12,6 +12,7 @@ stats, languages and contributions.
 - Architecture, dependencies and milestones: [`PLAN.md`](PLAN.md)
 - Project rules: [`spec/RULES.md`](spec/RULES.md)
 - Acceptance cases: [`spec/cases/`](spec/cases/)
+- **Wiki**: [Documentation & guides](https://github.com/Basheer-io/lityogit/wiki)
 
 LityoGit is inspired by the GitHub profile-builder category, not by any specific product's source
 code, branding, templates or assets.
